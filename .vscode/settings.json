@@ -1,0 +1,26 @@
+{
+    "dart.flutterSdkPath": "C:\\src\\flutter",
+    "dart.sdkPath": "C:\\src\\flutter\\bin\\cache\\dart-sdk",
+    "dart.enableSdkFormatter": true,
+    "[dart]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "editor.rulers": [80],
+        "editor.selectionHighlight": false,
+        "editor.tabCompletion": "onlySnippets",
+        "editor.wordBasedSuggestions": "off"
+    },
+    "dart.excludePathsFromAnalysis": [
+        "**/node_modules/**",
+        "**/.dart_tool/**",
+        "**/build/**"
+    ],
+    "terminal.integrated.env.windows": {
+        "DART": "C:\\src\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe"
+    },
+    "terminal.integrated.shellArgs.windows": [
+        "-NoExit",
+        "-Command",
+        "& {Write-Host 'Flutter/Dart via Dart SDK Direct'; $env:Path = 'C:\\src\\flutter\\bin\\cache\\dart-sdk\\bin;' + $env:Path}"
+    ]
+}

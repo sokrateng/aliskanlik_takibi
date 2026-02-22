@@ -1,0 +1,51 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Flutter: Pub Get (Dart SDK)",
+            "type": "shell",
+            "command": "C:\\src\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+            "args": ["pub", "get"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            }
+        },
+        {
+            "label": "Flutter: Pub Upgrade (Dart SDK)",
+            "type": "shell",
+            "command": "C:\\src\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+            "args": ["pub", "upgrade"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            }
+        },
+        {
+            "label": "Flutter: Pub Remove (Dart SDK)",
+            "type": "shell",
+            "command": "C:\\src\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+            "args": ["pub", "remove"],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            }
+        },
+        {
+            "label": "Flutter: Analyze (Dart SDK)",
+            "type": "shell",
+            "command": "C:\\src\\flutter\\bin\\cache\\dart-sdk\\bin\\dart.exe",
+            "args": ["analyze"],
+            "problemMatcher": [
+                "$dart"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            }
+        }
+    ]
+}
